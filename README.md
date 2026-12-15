@@ -1,57 +1,71 @@
+![PN monogram with two paths converging at a blue node](assets/identity/header.svg)
+
 # Pietro Nozella
 
-**Engenheiro de software full-stack**
+**Full-stack software engineer**
 
-Desenvolvo aplicações web e automações com TypeScript e Python, com foco em regras de negócio, integrações e dados.
+I build web applications and automation tools with TypeScript and Python. I’m especially interested in how systems handle conflicting updates, incomplete data, and unreliable APIs.
 
-[Portfólio](https://meu-case.vercel.app) · [Projetos](#user-content-projetos-em-destaque) · [Credenciais](#user-content-cursos-e-credenciais) · [E-mail](mailto:nozellasoneto@gmail.com)
+[Portfolio](https://meu-case.vercel.app) · [Email](mailto:nozellasoneto@gmail.com) · [All repositories](https://github.com/PietroNozella?tab=repositories)
 
-## Projetos em destaque
+<p>
+  <img src="assets/stack/typescript.svg" alt="TypeScript" height="28">
+  <img src="assets/stack/python.svg" alt="Python" height="28">
+  <img src="assets/stack/react.svg" alt="React" height="28">
+  <img src="assets/stack/nextdotjs.svg" alt="Next.js" height="28">
+  <img src="assets/stack/django.svg" alt="Django" height="28">
+  <img src="assets/stack/postgresql.svg" alt="PostgreSQL" height="28">
+  <img src="assets/stack/supabase.svg" alt="Supabase" height="28">
+  <img src="assets/stack/docker.svg" alt="Docker" height="28">
+</p>
 
-### SIGEE · Gestão de equipamentos escolares
+## Selected work
 
-Sistema de inventário, reservas, entregas e devoluções, desenvolvido em dupla. Implementei o fluxo de fechamento emergencial, que suspende entregas e registra a decisão do administrador sobre as reservas afetadas. Há um teste para duas reservas simultâneas do mesmo lote.
+### [SIGEE](https://github.com/PietroNozella/SIGEE) · School equipment management
 
-`Python` · `Django` · `PostgreSQL` · `Supabase`<br>
-[Repositório do SIGEE](https://github.com/PietroNozella/SIGEE) · [Fluxo de reservas](https://github.com/PietroNozella/SIGEE/blob/416306c79f18a717572d01d2d93081b08885dc04/docs/tecnica/fluxo-reservas-uso-historico.md) · [Teste de concorrência](https://github.com/PietroNozella/SIGEE/blob/416306c79f18a717572d01d2d93081b08885dc04/reservas/test_concorrencia.py#L69-L135)
+I built this system with a teammate to help schools track equipment, reservations, and returns. I implemented the emergency closure workflow and wrote a test for two teachers trying to reserve the same equipment at once.
 
-### Afero · Monitoramento de licitações
+`Django` `PostgreSQL` · [Reservation workflow](https://github.com/PietroNozella/SIGEE/blob/416306c79f18a717572d01d2d93081b08885dc04/docs/tecnica/fluxo-reservas-uso-historico.md) · [Concurrency test](https://github.com/PietroNozella/SIGEE/blob/416306c79f18a717572d01d2d93081b08885dc04/reservas/test_concorrencia.py#L69-L135)
 
-Consulta editais do PNCP e verifica buscas salvas diariamente. A rotina distingue consultas completas de resultados parciais e falhas, enquanto o banco evita duplicar um edital dentro do mesmo monitoramento.
+### [Afero](https://github.com/PietroNozella/auto-licita) · Public procurement monitoring
 
-`TypeScript` · `Next.js` · `Supabase` · `Vercel`<br>
-[Repositório do Afero](https://github.com/PietroNozella/auto-licita) · [Rotina de verificação](https://github.com/PietroNozella/auto-licita/blob/233e345bc1d697fb4d5abf1f0177da70db044a15/src/app/api/cron/verificar/route.ts#L45-L84)
+Afero checks Brazil’s public procurement portal daily for new opportunities. It flags incomplete searches and failed requests so users can tell when a search genuinely returned no matches.
 
-### This Moon · Prática de inglês com IA
+`Next.js` `Supabase` · [Monitoring logic](https://github.com/PietroNozella/auto-licita/blob/233e345bc1d697fb4d5abf1f0177da70db044a15/src/app/api/cron/verificar/route.ts#L45-L84) · [Deduplication rule](https://github.com/PietroNozella/auto-licita/blob/233e345bc1d697fb4d5abf1f0177da70db044a15/supabase/migrations/003_resultados_por_monitor.sql)
 
-Transforma frases do dia a dia em material de estudo. A revisão espaçada ajusta o intervalo à dificuldade indicada pelo estudante, e a IA sugere traduções, situações de uso e variações da frase.
+### [This Moon](https://github.com/PietroNozella/this-moon) · English practice
 
-`TypeScript` · `Next.js` · `Supabase` · `OpenAI SDK`<br>
-[Repositório do This Moon](https://github.com/PietroNozella/this-moon) · [Demo](https://this-moon.vercel.app) · [Lógica da revisão](https://github.com/PietroNozella/this-moon/blob/b7c98fc631cfbeabf147227ccdeff79baa423429/src/server/actions/learning.ts#L6-L19)
+Learners save phrases they encounter and get AI-generated translations and usage examples. Each difficulty rating determines when a phrase comes up for review again.
 
-## Outros projetos
+`TypeScript` `OpenAI SDK` · [Review scheduling](https://github.com/PietroNozella/this-moon/blob/b7c98fc631cfbeabf147227ccdeff79baa423429/src/server/actions/learning.ts#L6-L19) · [Live app](https://this-moon.vercel.app)
 
-- **[ENEM Treino](https://github.com/PietroNozella/apostila-enem)** · Aplicação Next.js com simulados e um pipeline Python de extração, revisão e validação de **1.286 questões** de provas oficiais.
-- **[ThinDesk](https://github.com/PietroNozella/thindesk-chamados)** · Evolução de um projeto de aula em Java e Spring Boot. Ao detectar conflito entre edições de um chamado, preserva o texto digitado no formulário.
-- **[FallSense](https://github.com/PietroNozella/pulseira-sensorial-iot-tcc)** · TCC em equipe sobre detecção de quedas, com aplicativo Flutter, API FastAPI e armazenamento de telemetria em PostgreSQL.
+## More projects
 
-## Cursos e credenciais
+- **[ENEM Treino](https://github.com/PietroNozella/apostila-enem)** · A practice app with a Python pipeline that extracts and validates [1,286 exam questions](https://github.com/PietroNozella/apostila-enem/blob/3b6de33923008fd0605ff637c2dc8cc469a2807e/data/prova_check.txt).
+- **[ThinDesk](https://github.com/PietroNozella/thindesk-chamados)** · I extended a Spring Boot class project to preserve unsaved text when two people edit the same support ticket.
+- **[FallSense](https://github.com/PietroNozella/pulseira-sensorial-iot-tcc)** · A team capstone on fall detection, with a Flutter app and a FastAPI backend for wearable sensor data.
 
-<a href="https://academy.claude.com/verify/fcfcd545080492a9e1b83c09501b7625"><img src="assets/credenciais/claude-code-101.png" alt="Verificar badge Claude Code 101" width="188"></a>
-<a href="https://academy.claude.com/verify/148d27e30c36a09ba71d420d19997865"><img src="assets/credenciais/ai-fluency-for-educators.png" alt="Verificar badge AI Fluency for Educators" width="188"></a>
+## Credentials
 
-**Claude Academy · dezembro de 2026**<br>
-[Verificar Claude Code 101](https://academy.claude.com/verify/fcfcd545080492a9e1b83c09501b7625) · [Verificar AI Fluency for Educators](https://academy.claude.com/verify/148d27e30c36a09ba71d420d19997865)
+**Claude Academy** · December 2026
+
+[Claude Code 101](https://academy.claude.com/verify/fcfcd545080492a9e1b83c09501b7625) · [AI Fluency for Educators](https://academy.claude.com/verify/148d27e30c36a09ba71d420d19997865)
 
 <details>
-<summary>Laboratórios e estudos</summary>
+<summary>View completion badges</summary>
 
-- [Mini AWS](https://github.com/PietroNozella/mini-AWS) · Laboratório de nuvem privada com FastAPI, Terraform e Proxmox.
-- [Docker Environments](https://github.com/PietroNozella/docker-environments) · Ambientes progressivos com Docker e Compose.
-- [Learning AI Engineering](https://github.com/PietroNozella/Learning-AI-Eng) · Exercícios e notas de estudo de engenharia de IA.
-- [Python Daily Projects](https://github.com/PietroNozella/python-daily-projects) · Exercícios e pequenos projetos em Python.
-- [Segurança web](https://github.com/PietroNozella/web-seguranca-estudo) · Laboratório sobre sessões em aplicações web.
+<a href="https://academy.claude.com/verify/fcfcd545080492a9e1b83c09501b7625"><img src="assets/credenciais/claude-code-101.png" alt="Verify Pietro Nozella’s Claude Code 101 badge" width="220"></a>
+<a href="https://academy.claude.com/verify/148d27e30c36a09ba71d420d19997865"><img src="assets/credenciais/ai-fluency-for-educators.png" alt="Verify Pietro Nozella’s AI Fluency for Educators badge" width="220"></a>
 
 </details>
 
-[Todos os repositórios](https://github.com/PietroNozella?tab=repositories) · [Código do portfólio](https://github.com/PietroNozella/meu-case)
+<details>
+<summary>Labs and learning notes</summary>
+
+[Private cloud](https://github.com/PietroNozella/mini-AWS) · [Docker Compose](https://github.com/PietroNozella/docker-environments) · [AI engineering](https://github.com/PietroNozella/Learning-AI-Eng) · [Python](https://github.com/PietroNozella/python-daily-projects) · [Web sessions](https://github.com/PietroNozella/web-seguranca-estudo)
+
+</details>
+
+---
+
+[nozellasoneto@gmail.com](mailto:nozellasoneto@gmail.com) · [Portfolio source](https://github.com/PietroNozella/meu-case)
