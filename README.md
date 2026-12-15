@@ -4,7 +4,7 @@
 
 Desenvolvo aplicações web e automações com TypeScript e Python, com foco em regras de negócio, integrações e dados.
 
-[Portfólio](https://meu-case.vercel.app) · [Projetos](#projetos-em-destaque) · [Credenciais](#cursos-e-credenciais) · [E-mail](mailto:nozellasoneto@gmail.com)
+[Portfólio](https://meu-case.vercel.app) · [Projetos](#user-content-projetos-em-destaque) · [Credenciais](#user-content-cursos-e-credenciais) · [E-mail](mailto:nozellasoneto@gmail.com)
 
 ## Projetos em destaque
 
