@@ -1,46 +1,28 @@
 # Pietro Nozella
 
-> Planejamento útil é o que vira produto publicado.
+**Engenheiro de software full-stack**
 
-Desenvolvedor full-stack que organiza escopo, tecnologia e entrega para transformar ideias em produtos simples, seguros e prontos para produção.
+Desenvolvo aplicações web, integrações e automações com TypeScript e Python, do planejamento ao deploy.
 
-<p align="center">
-  <a href="https://meu-case.vercel.app">Portfólio</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:nozellasoneto@gmail.com">E-mail</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/PietroNozella?tab=repositories">Repositórios</a>
-</p>
+[Portfólio](https://meu-case.vercel.app) · [E-mail](mailto:nozellasoneto@gmail.com) · [Repositórios](https://github.com/PietroNozella?tab=repositories)
 
----
+## Projetos selecionados
+
+- **[SIGEE](https://github.com/PietroNozella/SIGEE)** — Sistema para escolas controlarem o inventário de equipamentos e acompanharem reservas, entregas, devoluções e manutenções. Python, Django, PostgreSQL e Supabase.
+- **[This Moon](https://github.com/PietroNozella/this-moon)** — Aplicação de prática de inglês para salvar frases do dia a dia e treinar escuta, repetição e revisão, com recursos assistidos por IA. Next.js, TypeScript e Supabase. [Ver demo do This Moon](https://this-moon.vercel.app)
+- **[Meu Case](https://github.com/PietroNozella/meu-case)** — Meu portfólio de projetos e áreas de atuação, desenvolvido com React, TypeScript, Vite e Tailwind CSS.
 
 ## Stack de trabalho
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-</p>
-## Projetos selecionados
+TypeScript, JavaScript, Python, React, Next.js, Django, PostgreSQL, Supabase, Tailwind CSS e Vercel.
 
-| Projeto | Problema que resolve | Stack | Acesso |
-|---|---|---|---|
-| **Meu Case** | Portfólio pessoal com projetos, stack e canais de contato. | React, TypeScript, Vite, Tailwind CSS | [Repositório](https://github.com/PietroNozella/meu-case) · [Demo](https://meu-case.vercel.app) |
-| **This Moon** | Transforma inglês real em prática diária. | Next.js, Supabase, OpenAI, TypeScript | [Repositório](https://github.com/PietroNozella/this-moon) · [Demo](https://this-moon.vercel.app) |
-| **Docker Environments** | Ambientes progressivos para estudar Docker e stacks com múltiplos serviços. | Docker, Docker Compose, Node.js, Python | [Repositório](https://github.com/PietroNozella/docker-environments) |
-| **SIGEE** | Gestão de equipamentos escolares, reservas, movimentações e manutenções. | Python, Django, PostgreSQL, Supabase | [Repositório](https://github.com/PietroNozella/SIGEE) |
+## Cursos e credenciais
 
-## Estudos em andamento
+- **Claude Code 101** · Claude Academy · dez. 2026. Uso de agentes de código para planejar, implementar e revisar mudanças. [Verificar credencial de Claude Code 101](https://academy.claude.com/verify/fcfcd545080492a9e1b83c09501b7625)
+- **AI Fluency for Educators** · Claude Academy · dez. 2026. Integração de IA à prática pedagógica com foco em uso responsável. [Verificar credencial de AI Fluency for Educators](https://academy.claude.com/verify/148d27e30c36a09ba71d420d19997865)
 
-- [Python Daily Projects](https://github.com/PietroNozella/python-daily-projects) — desafios, notebooks e pequenos projetos em Python.
-- [Segurança web](https://github.com/PietroNozella/web-seguranca-estudo) — estudos e laboratórios de segurança para aplicações web.
+## Estudos e laboratórios
 
----
-
-Aberto a oportunidades e colaborações. [meu-case.vercel.app](https://meu-case.vercel.app) · [nozellasoneto@gmail.com](mailto:nozellasoneto@gmail.com)
+- [Docker Environments](https://github.com/PietroNozella/docker-environments) — Laboratórios com Docker e Docker Compose.
+- [Python Daily Projects](https://github.com/PietroNozella/python-daily-projects) — Desafios, notebooks e pequenos projetos em Python.
+- [Segurança web](https://github.com/PietroNozella/web-seguranca-estudo) — Estudos sobre segurança em aplicações web.
