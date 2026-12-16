@@ -2,11 +2,11 @@
 
 # Pietro Nozella
 
-**Full-stack software engineer**
+**Engenheiro de Software**
 
 I build web applications and automation tools with TypeScript and Python. I’m especially interested in how systems handle conflicting updates, incomplete data, and unreliable APIs.
 
-[Portfolio](https://meu-case.vercel.app) · [Email](mailto:nozellasoneto@gmail.com) · [All repositories](https://github.com/PietroNozella?tab=repositories)
+[Portfolio · PN Orbital](https://meu-case.vercel.app/) · [Email](mailto:nozellasoneto@gmail.com) · [All repositories](https://github.com/PietroNozella?tab=repositories)
 
 <p>
   <img src="assets/stack/typescript.svg" alt="TypeScript" height="28">
