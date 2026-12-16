@@ -2,7 +2,7 @@
 
 # Pietro Nozella
 
-**Engenheiro de Software**
+**Software Engineer**
 
 I build web applications and automation tools with TypeScript and Python. I’m especially interested in how systems handle conflicting updates, incomplete data, and unreliable APIs.
 
